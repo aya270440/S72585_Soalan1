@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rgTip" type="id" />
+    <item name="rb5" type="id" />
+    <item name="rb10" type="id" />
+    <item name="rb15" type="id" />
+    <item name="btnCalculate" type="id" />
+</resources>
